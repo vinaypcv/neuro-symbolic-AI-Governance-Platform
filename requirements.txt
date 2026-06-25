@@ -1,0 +1,11 @@
+z3-solver
+networkx
+psutil
+fastapi
+uvicorn
+sentence-transformers
+chromadb
+requests
+torch
+numpy
+pydantic

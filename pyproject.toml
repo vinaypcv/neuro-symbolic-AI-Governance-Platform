@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro-symbolic-agent-guardrail"
+version = "0.1.0"
+description = "A five-layer neuro-symbolic firewall for validating autonomous agent actions."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+dependencies = [
+    "z3-solver",
+    "networkx",
+    "psutil",
+    "fastapi",
+    "uvicorn",
+    "sentence-transformers",
+    "chromadb",
+    "requests",
+    "torch",
+    "numpy",
+    "pydantic",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
